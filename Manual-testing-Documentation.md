@@ -5,5 +5,5 @@
 | **Music Forward/Previous**       | Forward/Previous functionality        | Current track should change as expected | 1. play an album with atleast 2 tracks.<br> 2. Press Forward <br> 3. Press Previous.             | Pressed track should play, then the next in the queue, then the first track again.          | ✅ | |
 | **Playlist**   | Add a new playlist          | Test adding and saving a new playlist.               | 1. Click Create New Playlist.<br> 2. Add tracks.<br> 3. Click Save Playlist.            | Playlist should appear in the playlist list. | ✅ | This test requires login. |
 | **UI**             | Button click functionality | Test all buttons are clickable and responsive. | 1. Click through each button on the UI.      | Buttons should respond to clicks.  | ✅ |
-| **Profile Picture**  | Change profile picture | Test if profile picture correctly changes to the selected | 1. Click on the profile picture in profile details.<br> 2. Select an image that is <1MB | Image should load correctly. | ✅ | |
+| **Profile Picture**  | Change profile picture | Test if profile picture correctly changes to the selected | 1. Click on the profile picture in profile details.<br> 2. Select an image that is <1MB | Image should load correctly. | ✅ | This test requires login. |
 
