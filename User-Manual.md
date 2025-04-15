@@ -1,7 +1,7 @@
 
 ## Getting Started
 
-For instructions on how to install and launch the application, refer to the README.
+For instructions on how to install and launch the application, refer to the [README](https://github.com/BroGamesJaj/Thingy/blob/main/README.md).
 
 The application can be used without Sign-up, but with limited features.
 
