@@ -16,6 +16,7 @@
 3. Run **GenerateProjects.bat**.
 
 ### Running builds
+Backend must be running on localhost:3000.
 The .exe can be found in build/bin/Windows-{PROCESSOR}.<br>
 There is a Debug build and a Release, found in their respective folders.<br>
 The application can also be run and rebuilt using either the **GenerateProjects.bat** or using the visual studio solution in build.
