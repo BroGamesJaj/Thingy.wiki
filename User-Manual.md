@@ -22,6 +22,11 @@ The buttons: <br>
 ![image](https://github.com/user-attachments/assets/280c10b5-c372-4c1d-991e-ea5a2fd81118) Shuffle: Shuffle the queue.<br>
 ![image](https://github.com/user-attachments/assets/b7e199ae-b19b-47fe-8088-41ed043e5119) Add to Playlists: Add the current track to the selected playlists.
 
+### Customizing the layout:
+1. The drag handle is always on the top of the module.
+2. Grab the handle bar by holding the left mouse button.
+3. Drag the section where you see fit.
+
 ### Searching for content:
 
 1. Click the search bar.
