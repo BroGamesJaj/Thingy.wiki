@@ -1,3 +1,11 @@
+## About
+The application is made with 100% C++, built using CMake and MSVC.<br>
+It utilizes multiple libraries:
+* Dear ImGui - UI.
+* SDL3 and SDL mixer - rendering and audio.
+* libcurl - Networking.
+* spdlog - Debugging.
+
 ## Setting up the development environment
 
 ### Requirements
